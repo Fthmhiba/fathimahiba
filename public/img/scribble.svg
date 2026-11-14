@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" width="1440" height="900">
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0E0E0C"/>
+      <stop offset="100%" stop-color="#080807"/>
+    </linearGradient>
+    <linearGradient id="lime-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C9F24D"/>
+      <stop offset="100%" stop-color="#8BB51A"/>
+    </linearGradient>
+    <linearGradient id="card-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#181815"/>
+      <stop offset="100%" stop-color="#121210"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="16" flood-color="#000" flood-opacity="0.6"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1440" height="900" fill="url(#bg-grad)"/>
+
+  <!-- Subtle Blueprint Grid -->
+  <g opacity="0.08" stroke="#F2EFE6" stroke-width="1">
+    <line x1="0" y1="180" x2="1440" y2="180"/>
+    <line x1="0" y1="360" x2="1440" y2="360"/>
+    <line x1="0" y1="540" x2="1440" y2="540"/>
+    <line x1="0" y1="720" x2="1440" y2="720"/>
+    <line x1="240" y1="0" x2="240" y2="900"/>
+    <line x1="480" y1="0" x2="480" y2="900"/>
+    <line x1="720" y1="0" x2="720" y2="900"/>
+    <line x1="960" y1="0" x2="960" y2="900"/>
+    <line x1="1200" y1="0" x2="1200" y2="900"/>
+  </g>
+
+  <!-- Browser Header Bar -->
+  <rect x="0" y="0" width="1440" height="60" fill="#141412" stroke="#232320" stroke-width="1"/>
+  <circle cx="36" cy="30" r="6" fill="#FF5F56"/>
+  <circle cx="56" cy="30" r="6" fill="#FFBD2E"/>
+  <circle cx="76" cy="30" r="6" fill="#27C93F"/>
+  
+  <rect x="120" y="14" width="480" height="32" rx="6" fill="#0C0C0A" stroke="#232320" stroke-width="1"/>
+  <text x="140" y="35" font-family="'JetBrains Mono', monospace" font-size="13" fill="#7C796D">scribble-support.app/workspace · React + Supabase</text>
+
+  <rect x="1260" y="18" width="140" height="24" rx="12" fill="#1C2412" stroke="#C9F24D" stroke-width="1"/>
+  <circle cx="1275" cy="30" r="4" fill="#C9F24D"/>
+  <text x="1288" y="34" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="600" fill="#C9F24D">LIVE SYNC</text>
+
+  <!-- Main Content Layout -->
+  <!-- Left Navigation / Metrics Pane -->
+  <g transform="translate(60, 100)">
+    <rect width="320" height="740" rx="16" fill="url(#card-grad)" stroke="#232320" stroke-width="1" filter="url(#shadow)"/>
+    
+    <text x="32" y="50" font-family="'Clash Display', sans-serif" font-size="24" font-weight="700" fill="#F2EFE6">Scribble.</text>
+    <text x="32" y="75" font-family="'JetBrains Mono', monospace" font-size="12" fill="#B0AC9F">Dysgraphia Motor Support</text>
+
+    <!-- Nav Items -->
+    <rect x="24" y="110" width="272" height="48" rx="8" fill="#1E2314" stroke="#C9F24D" stroke-width="1"/>
+    <text x="44" y="140" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="600" fill="#C9F24D">◈ Stroke Analysis</text>
+
+    <rect x="24" y="170" width="272" height="48" rx="8" fill="#151513" stroke="#232320" stroke-width="1"/>
+    <text x="44" y="200" font-family="'JetBrains Mono', monospace" font-size="14" fill="#B0AC9F">◇ Visual Guides</text>
+
+    <rect x="24" y="230" width="272" height="48" rx="8" fill="#151513" stroke="#232320" stroke-width="1"/>
+    <text x="44" y="260" font-family="'JetBrains Mono', monospace" font-size="14" fill="#B0AC9F">◇ Real-time Progress</text>
+
+    <!-- Metrics Card -->
+    <rect x="24" y="330" width="272" height="180" rx="12" fill="#131311" stroke="#232320" stroke-width="1"/>
+    <text x="40" y="365" font-family="'JetBrains Mono', monospace" font-size="12" fill="#7C796D">SESSION ACCURACY</text>
+    <text x="40" y="415" font-family="'Clash Display', sans-serif" font-size="44" font-weight="700" fill="#C9F24D">94.8%</text>
+    <text x="40" y="445" font-family="'JetBrains Mono', monospace" font-size="12" fill="#B0AC9F">+18% visual alignment</text>
+    <rect x="40" y="470" width="240" height="8" rx="4" fill="#232320"/>
+    <rect x="40" y="470" width="220" height="8" rx="4" fill="url(#lime-grad)"/>
+
+    <!-- Supabase Status -->
+    <rect x="24" y="540" width="272" height="150" rx="12" fill="#131311" stroke="#232320" stroke-width="1"/>
+    <text x="40" y="575" font-family="'JetBrains Mono', monospace" font-size="12" fill="#7C796D">SUPABASE ENGINE</text>
+    <text x="40" y="605" font-family="'JetBrains Mono', monospace" font-size="13" fill="#F2EFE6">Postgres Realtime WebSockets</text>
+    <text x="40" y="630" font-family="'JetBrains Mono', monospace" font-size="11" fill="#C9F24D">● Latency: 22ms</text>
+    <text x="40" y="655" font-family="'JetBrains Mono', monospace" font-size="11" fill="#B0AC9F">Role-based student sync active</text>
+  </g>
+
+  <!-- Interactive Handwriting Workspace Canvas -->
+  <g transform="translate(420, 100)">
+    <rect width="960" height="740" rx="16" fill="url(#card-grad)" stroke="#232320" stroke-width="1" filter="url(#shadow)"/>
+
+    <!-- Canvas Header -->
+    <text x="48" y="56" font-family="'Clash Display', sans-serif" font-size="28" font-weight="600" fill="#F2EFE6">Letter Formation &amp; Spatial Alignment</text>
+    <text x="48" y="85" font-family="'JetBrains Mono', monospace" font-size="13" fill="#B0AC9F">Target: Kinetic curve stabilization for handwriting consistency</text>
+
+    <!-- Toolbar -->
+    <rect x="740" y="40" width="170" height="40" rx="8" fill="#1D2413" stroke="#C9F24D" stroke-width="1"/>
+    <text x="760" y="65" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="600" fill="#C9F24D">Export Stroke Log ↗</text>
+
+    <!-- Interactive Canvas Board -->
+    <rect x="48" y="120" width="864" height="440" rx="12" fill="#0C0C0A" stroke="#232320" stroke-width="1"/>
+    
+    <!-- Handwriting baseline guides -->
+    <line x1="88" y1="200" x2="872" y2="200" stroke="#33332C" stroke-width="1" stroke-dasharray="4 4"/>
+    <line x1="88" y1="280" x2="872" y2="280" stroke="#C9F24D" stroke-width="1.5" opacity="0.6"/>
+    <line x1="88" y1="360" x2="872" y2="360" stroke="#33332C" stroke-width="1" stroke-dasharray="4 4"/>
+    <line x1="88" y1="440" x2="872" y2="440" stroke="#232320" stroke-width="1"/>
+
+    <!-- Stylized handwritten curve vector -->
+    <path d="M 120 280 C 160 170, 220 170, 260 280 C 300 390, 360 390, 400 280 C 440 180, 500 180, 540 280 C 580 380, 640 380, 680 280 C 720 200, 780 200, 820 280" 
+          fill="none" stroke="url(#lime-grad)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Key point indicators -->
+    <circle cx="260" cy="280" r="7" fill="#C9F24D" stroke="#0C0C0A" stroke-width="2"/>
+    <circle cx="400" cy="280" r="7" fill="#C9F24D" stroke="#0C0C0A" stroke-width="2"/>
+    <circle cx="540" cy="280" r="7" fill="#C9F24D" stroke="#0C0C0A" stroke-width="2"/>
+    <circle cx="680" cy="280" r="7" fill="#C9F24D" stroke="#0C0C0A" stroke-width="2"/>
+
+    <!-- Annotation badge -->
+    <rect x="420" y="160" width="180" height="32" rx="6" fill="#1C2412" stroke="#C9F24D" stroke-width="1"/>
+    <text x="432" y="181" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="600" fill="#C9F24D">✓ Baseline Deviation: &lt; 2px</text>
+
+    <!-- Bottom Stat Badges -->
+    <g transform="translate(48, 590)">
+      <rect width="260" height="90" rx="10" fill="#141412" stroke="#232320" stroke-width="1"/>
+      <text x="24" y="32" font-family="'JetBrains Mono', monospace" font-size="11" fill="#7C796D">SMOOTHING ENGINE</text>
+      <text x="24" y="60" font-family="'Clash Display', sans-serif" font-size="20" font-weight="600" fill="#F2EFE6">Catmull-Rom Spline</text>
+
+      <rect x="300" y="0" width="260" height="90" rx="10" fill="#141412" stroke="#232320" stroke-width="1"/>
+      <text x="324" y="32" font-family="'JetBrains Mono', monospace" font-size="11" fill="#7C796D">DATA PERSISTENCE</text>
+      <text x="324" y="60" font-family="'Clash Display', sans-serif" font-size="20" font-weight="600" fill="#F2EFE6">Supabase Realtime DB</text>
+
+      <rect x="600" y="0" width="264" height="90" rx="10" fill="#141412" stroke="#232320" stroke-width="1"/>
+      <text x="624" y="32" font-family="'JetBrains Mono', monospace" font-size="11" fill="#7C796D">FRAMEWORK</text>
+      <text x="624" y="60" font-family="'Clash Display', sans-serif" font-size="20" font-weight="600" fill="#C9F24D">React 18 + Tailwind</text>
+    </g>
+  </g>
+</svg>
