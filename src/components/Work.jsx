@@ -1,17 +1,23 @@
 import React, { useState, useEffect, useRef } from 'react';
-import { projects } from '../data/portfolioData';
+import { projects, projectTechFilters } from '../data/portfolioData';
 import ProjectCard from './ProjectCard';
+
+function projectMatchesFilter(project, filter) {
+  if (!filter || filter.id === 'All') return true;
+  return project.tags.some((tag) => filter.tags.includes(tag.toLowerCase()));
+}
 
 export default function Work() {
   const [selectedFilter, setSelectedFilter] = useState('All');
   const sectionRef = useRef(null);
   const orbRef = useRef(null);
 
-  const categories = ['All', 'Commerce', 'Logistics', 'Assistive Tech', 'Systems', 'Corporate', 'Government'];
+  const activeFilter =
+    projectTechFilters.find((f) => f.id === selectedFilter) || projectTechFilters[0];
 
-  const filteredProjects = selectedFilter === 'All'
-    ? projects
-    : projects.filter((p) => p.category.toLowerCase() === selectedFilter.toLowerCase());
+  const filteredProjects = projects.filter((p) =>
+    projectMatchesFilter(p, activeFilter)
+  );
 
   // Background ambient parallax glow
   useEffect(() => {
@@ -53,20 +59,30 @@ export default function Work() {
           </p>
         </div>
 
-        {/* Interactive category filters */}
-        <div className="work-filters" role="tablist" aria-label="Project filter categories">
-          {categories.map((cat) => (
-            <button
-              key={cat}
-              type="button"
-              role="tab"
-              aria-selected={selectedFilter === cat}
-              className={`filter-btn ${selectedFilter === cat ? 'active' : ''}`}
-              onClick={() => setSelectedFilter(cat)}
-            >
-              {cat}
-            </button>
-          ))}
+        {/* Interactive technology stack filters */}
+        <div className="work-filters" role="tablist" aria-label="Filter projects by technology">
+          {projectTechFilters.map((filter) => {
+            const count =
+              filter.id === 'All'
+                ? projects.length
+                : projects.filter((p) => projectMatchesFilter(p, filter)).length;
+
+            if (count === 0) return null;
+
+            return (
+              <button
+                key={filter.id}
+                type="button"
+                role="tab"
+                aria-selected={selectedFilter === filter.id}
+                className={`filter-btn ${selectedFilter === filter.id ? 'active' : ''}`}
+                onClick={() => setSelectedFilter(filter.id)}
+              >
+                <span>{filter.label}</span>
+                <span className="filter-count">{count}</span>
+              </button>
+            );
+          })}
         </div>
 
         <div className="projects-list">
@@ -77,6 +93,7 @@ export default function Work() {
               index={index}
               total={filteredProjects.length}
               isFlip={index % 2 === 1}
+              activeFilterTags={activeFilter.tags}
             />
           ))}
         </div>

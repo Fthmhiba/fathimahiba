@@ -1,9 +1,8 @@
 import React, { useRef, useEffect } from 'react';
 
-export default function ProjectCard({ project, index = 0, total = 6, isFlip }) {
+export default function ProjectCard({ project, index = 0, total = 6, isFlip, activeFilterTags = [] }) {
   const cardRef = useRef(null);
   const shotRef = useRef(null);
-  const imgRef = useRef(null);
   const bgNumRef = useRef(null);
 
   // 3D Pointer perspective tilt on the image card
@@ -64,11 +63,6 @@ export default function ProjectCard({ project, index = 0, total = 6, isFlip }) {
         const scrollProgress = (windowH - rect.top) / totalDist;
         const centerFactor = Math.max(-1, Math.min(1, (scrollProgress - 0.5) * 2));
 
-        if (imgRef.current) {
-          const imgY = centerFactor * -26;
-          imgRef.current.style.transform = `translate3d(0, ${imgY.toFixed(1)}px, 0)`;
-        }
-
         if (bgNumRef.current) {
           const numY = centerFactor * -42;
           bgNumRef.current.style.transform = `translate3d(0, ${numY.toFixed(1)}px, 0)`;
@@ -94,7 +88,7 @@ export default function ProjectCard({ project, index = 0, total = 6, isFlip }) {
       window.removeEventListener('scroll', onScroll);
       window.removeEventListener('resize', onScroll);
     };
-  }, [index]);
+  }, [index, total]);
 
   return (
     <article
@@ -123,7 +117,6 @@ export default function ProjectCard({ project, index = 0, total = 6, isFlip }) {
       >
         <div className="project-shot-parallax">
           <img
-            ref={imgRef}
             src={project.image}
             alt={`${project.title} website screenshot`}
             loading="lazy"
@@ -146,10 +139,21 @@ export default function ProjectCard({ project, index = 0, total = 6, isFlip }) {
           </a>
         </h3>
         <p>{project.description}</p>
+        {project.outcome && (
+          <p className="project-outcome mono">
+            <span className="outcome-dot" aria-hidden="true">↗</span>
+            <span>{project.outcome}</span>
+          </p>
+        )}
         <div className="project-tags">
-          {project.tags.map((tag) => (
-            <span key={tag}>{tag}</span>
-          ))}
+          {project.tags.map((tag) => {
+            const isActive = activeFilterTags.includes(tag.toLowerCase());
+            return (
+              <span key={tag} className={isActive ? 'active' : undefined}>
+                {tag}
+              </span>
+            );
+          })}
         </div>
       </div>
     </article>

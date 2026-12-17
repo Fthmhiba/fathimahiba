@@ -95,7 +95,7 @@ export default function Hero({ onOpenContact }) {
               <span className="count">{count}+</span> {personalInfo.stats[0]?.label || 'client projects delivered'}
             </li>
             <li>{personalInfo.stats[1]?.text || '2+ years professional experience'}</li>
-            <li>{personalInfo.stats[2]?.text || 'Available immediately · Visit visa'}</li>
+            <li>{personalInfo.stats[2]?.text || 'Available immediately · Relocation & remote'}</li>
           </ul>
         </div>
 
@@ -108,6 +108,18 @@ export default function Hero({ onOpenContact }) {
           >
             View selected work <span className="arrow" aria-hidden="true">↓</span>
           </a>
+          <a
+            className="btn btn-whatsapp btn-arrow-right"
+            href={`${personalInfo.whatsappUrl}?text=${encodeURIComponent(
+              'Hi Hiba, I saw your portfolio and would like to book a quick call!'
+            )}`}
+            target="_blank"
+            rel="noopener noreferrer"
+            onMouseMove={handleButtonMouseMove}
+            onMouseLeave={handleButtonMouseLeave}
+          >
+            WhatsApp / Book a call <span className="arrow" aria-hidden="true">↗</span>
+          </a>
           <button
             type="button"
             className="btn btn-ghost"
@@ -115,7 +127,7 @@ export default function Hero({ onOpenContact }) {
             onMouseMove={handleButtonMouseMove}
             onMouseLeave={handleButtonMouseLeave}
           >
-            Get in touch
+            Email me
           </button>
         </div>
       </div>

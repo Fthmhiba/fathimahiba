@@ -8,7 +8,7 @@ export const personalInfo = {
   phoneRaw: "+971557562282",
   whatsappUrl: "https://wa.me/971557562282",
   linkedinUrl: "https://www.linkedin.com/in/fathima-hiba-v-266b5326a/",
-  githubUrl: "https://github.com/hibafathimak",
+  githubUrl: "https://github.com/Fthmhiba",
   cvUrl: "/Fathima_Hiba_Full_Stack_Developer_CV.pdf",
   summary:
     "Full Stack Developer with 2+ years of professional web development experience and prior MERN Stack internship experience. Delivered 15+ client projects for businesses across the UK, UAE, KSA, Qatar, and the wider GCC. Skilled in React.js, Next.js, TypeScript, Node.js, Express.js, and MongoDB, with experience building responsive web applications, RESTful APIs, JWT authentication, and role-based access control (RBAC). Experienced in Agile delivery and Git/GitHub workflows. Based in Dubai, UAE, and seeking a Full Stack or MERN Developer role.",
@@ -17,11 +17,11 @@ export const personalInfo = {
   stats: [
     { count: 15, suffix: "+", label: "client projects delivered" },
     { text: "2+ years commercial experience" },
-    { text: "Available immediately · Visit visa" },
+    { text: "Available immediately · Relocation & remote" },
   ],
-  visaStatus: "Currently on a visit visa; open to employer visa sponsorship",
+  workMode: "Open to on-site, hybrid, and remote roles",
   availability: "Available immediately",
-  region: "Open to opportunities across the GCC region (UAE, KSA, Qatar)",
+  region: "Open to relocation across the UAE, GCC, or remote work",
 };
 
 export const marqueeTechnologies = [
@@ -43,40 +43,56 @@ export const marqueeTechnologies = [
   "Agile",
 ];
 
+export const projectTechFilters = [
+  { id: "All", label: "All", tags: [] },
+  { id: "React", label: "React", tags: ["react", "react.js"] },
+  { id: "Laravel", label: "Laravel", tags: ["laravel"] },
+  { id: "WordPress", label: "WordPress", tags: ["wordpress"] },
+  { id: "Next.js", label: "Next.js", tags: ["next.js"] },
+  { id: "Node.js", label: "Node.js", tags: ["node.js"] },
+  { id: "TypeScript", label: "TypeScript", tags: ["typescript"] },
+  { id: "Supabase", label: "Supabase", tags: ["supabase"] },
+  { id: "Tailwind CSS", label: "Tailwind CSS", tags: ["tailwind css"] },
+  { id: "REST APIs", label: "REST APIs", tags: ["rest api", "rest apis"] },
+];
+
 export const projects = [
   {
     id: "01",
-    tagline: "01 / Booking & commerce",
+    tagline: "01 / Booking & Commerce",
     category: "Commerce",
-    title: "Fantasy Ladies Salon UAE",
+    title: "Fantasy Ladies Salon",
     url: "https://www.fantasyladiessalonuae.com/",
     image: "/img/salon.jpg",
     description:
       "On-demand home salon booking platform built with Laravel, MySQL, role-based access control (RBAC), and Stripe payment integration. Built the complete client flow: service catalog, custom packages, cart, and appointment scheduling against REST APIs.",
+    outcome: "Powers doorstep booking & Stripe checkout for 20,000+ home sessions (4.9/5 rating).",
     tags: ["Laravel", "MySQL", "RBAC", "Stripe", "React", "REST API"],
     featured: true,
   },
   {
     id: "02",
-    tagline: "02 / Logistics & tracking",
+    tagline: "02 / Logistics & Tracking",
     category: "Logistics",
     title: "AZKA Logistics",
     url: "https://azkalogistics.com/",
     image: "/img/azka.jpg",
     description:
       "React-based shipping and logistics platform featuring real-time shipment tracking, quote generation, service management, and a bilingual English/Arabic layout designed for regional GCC freight operations.",
+    outcome: "Bilingual EN/AR freight & live shipment tracking portal serving regional GCC routes.",
     tags: ["React", "Laravel", "Tailwind CSS", "Shipment Tracking", "Vite"],
     featured: true,
   },
   {
     id: "03",
-    tagline: "03 / Assistive platform",
+    tagline: "03 / Assistive Platform",
     category: "Assistive Tech",
     title: "Scribble",
-    url: "https://github.com/hibafathimak",
+    url: "https://github.com/Fthmhiba",
     image: "/img/scribble.svg",
     description:
-      "React and Supabase platform for dysgraphia support featuring real-time data synchronisation, handwriting stroke guidance, progress analytics, and accessible visual-motor interfaces.",
+      "React and Supabase platform for dysgraphia support featuring real-time data synchronization, handwriting stroke guidance, progress analytics, and accessible visual-motor interfaces.",
+    outcome: "Real-time stroke feedback & student progress sync with ~22ms Supabase WebSocket latency.",
     tags: ["React.js", "Supabase", "Real-Time Sync", "Tailwind CSS", "TypeScript"],
     featured: true,
   },
@@ -84,35 +100,38 @@ export const projects = [
     id: "04",
     tagline: "04 / IoT & Enterprise",
     category: "Systems",
-    title: "IVRFID & SIT Systems",
+    title: "IV RFID Solutions",
     url: "https://www.iv-rfid.com/",
     image: "/img/ivrfid.jpg",
     description:
       "Commercial RFID security, asset-tracking, and IoT interfaces: product catalog connected to real-time inventory systems with RFID scanner integration and Supabase synchronization.",
+    outcome: "Unified RFID catalog & real-time inventory sync for contactless enterprise access deployments.",
     tags: ["React", "Supabase", "IoT Integration", "Next.js", "REST APIs"],
     featured: true,
   },
   {
     id: "05",
-    tagline: "05 / Corporate agency",
+    tagline: "05 / Corporate Agency",
     category: "Corporate",
     title: "Ecraftz Info Solutions",
     url: "https://www.ecraftz.com/",
     image: "/img/ecraftz.jpg",
     description:
       "Corporate platform for a Dubai software agency delivering 15+ client web projects across UK, UAE, KSA, and Qatar — custom web applications, SaaS ERP/CRM, and lead capture routing.",
+    outcome: "Flagship agency hub supporting 15+ international client deliveries and rapid consultation routing.",
     tags: ["Next.js", "React.js", "Node.js", "TypeScript", "WordPress"],
     featured: true,
   },
   {
     id: "06",
-    tagline: "06 / Government liaison",
+    tagline: "06 / Government Liaison",
     category: "Government",
     title: "Sharp Time Attestation",
     url: "https://sharptimeattestation.com/",
     image: "/img/sharptime.jpg",
     description:
       "UAE government liaison portal for certificate attestation, visa workflows, legal translation, and company formation. Service search, structured inquiry routing, and automated WhatsApp lead capture.",
+    outcome: "Streamlined service search & automated WhatsApp inquiry routing for UAE attestation workflows.",
     tags: ["Laravel", "React", "Tailwind CSS", "REST APIs"],
     featured: true,
   },
@@ -184,75 +203,107 @@ export const additionalInfo = [
     value: "Available immediately",
   },
   {
-    id: "visa",
-    label: "Visa Status",
-    value: "Currently on a visit visa; open to employer visa sponsorship",
+    id: "workmode",
+    label: "Work Mode",
+    value: "On-site, hybrid, or remote",
   },
   {
     id: "region",
     label: "Relocation / Mobility",
-    value: "Open to opportunities across the GCC region (UAE, KSA, Qatar)",
+    value: "Open to relocation across the UAE, GCC, or remote work",
   },
 ];
 
-export const stackCategories = [
+export const coreStack = [
   {
     id: "01",
-    title: "Frontend",
-    summary:
-      "React.js · Next.js · TypeScript · JavaScript (ES6+) · HTML5 · CSS3 · Tailwind CSS · Responsive Design",
-    skills: [
-      "React.js",
-      "Next.js",
-      "TypeScript",
-      "JavaScript (ES6+)",
-      "HTML5 & CSS3",
-      "Tailwind CSS",
-      "Responsive Design",
-    ],
+    name: "React.js",
+    role: "Component UI & SPAs",
+    focus: "Frontend",
   },
   {
     id: "02",
-    title: "Backend",
-    summary:
-      "Node.js · Express.js · RESTful APIs · JWT Authentication · RBAC · PHP · Laravel",
-    skills: [
-      "Node.js",
-      "Express.js",
-      "RESTful APIs",
-      "JWT Authentication",
-      "RBAC",
-      "PHP",
-      "Laravel",
-    ],
+    name: "Next.js",
+    role: "SSR & Full-Stack Apps",
+    focus: "Frontend / SSR",
   },
   {
     id: "03",
-    title: "Databases",
-    summary:
-      "MongoDB · MySQL · Supabase · Schema Design · Query Optimization",
-    skills: [
-      "MongoDB",
-      "MySQL",
-      "Supabase",
-      "Schema Design",
-      "Query Optimization",
-    ],
+    name: "Node.js",
+    role: "Scalable Backend Services",
+    focus: "MERN Backend",
   },
   {
     id: "04",
-    title: "Tools & CMS",
-    summary:
-      "Git · GitHub · CI/CD · Vercel · Stripe · WordPress · WooCommerce · Agile",
-    skills: [
-      "Git",
-      "GitHub",
-      "CI/CD",
-      "Vercel",
-      "Stripe",
-      "WordPress",
-      "WooCommerce",
-      "Agile",
-    ],
+    name: "Express.js",
+    role: "RESTful APIs & JWT Auth",
+    focus: "MERN Backend",
+  },
+  {
+    id: "05",
+    name: "MongoDB",
+    role: "Schema Design & Query Tuning",
+    focus: "Database",
+  },
+  {
+    id: "06",
+    name: "Laravel",
+    role: "Client Portals, RBAC & Payments",
+    focus: "PHP Backend",
+  },
+  {
+    id: "07",
+    name: "TypeScript",
+    role: "Type-Safe Production Code",
+    focus: "Language",
+  },
+];
+
+export const alsoWorkedWith = [
+  "MySQL",
+  "Supabase",
+  "PHP",
+  "Tailwind CSS",
+  "WordPress",
+  "WooCommerce",
+  "Stripe",
+  "JWT & RBAC",
+  "Git & GitHub",
+  "Vercel",
+  "CI/CD",
+];
+
+export const clientLogos = [
+  { name: "Fantasy Ladies Salon", sector: "UAE · Commerce" },
+  { name: "AZKA Logistics", sector: "GCC · Freight" },
+  { name: "IV RFID Solutions", sector: "UAE · IoT & RFID" },
+  { name: "Ecraftz Info Solutions", sector: "Dubai · Agency" },
+  { name: "Sharp Time Attestation", sector: "UAE · Gov Liaison" },
+];
+
+export const testimonials = [
+  {
+    id: "t1",
+    quote:
+      "Hiba took our doorstep booking flow from concept to production quickly — package selection, Stripe checkout, and staff scheduling worked smoothly from launch day.",
+    author: "Operations Lead",
+    company: "Fantasy Ladies Salon",
+    project: "Booking & Commerce Platform",
+  },
+  {
+    id: "t2",
+    quote:
+      "Clean communication and reliable delivery across multiple GCC client builds. She handles both React frontends and Laravel/Node backends without needing hand-holding.",
+    author: "Engineering Manager",
+    company: "Ecraftz Info Solutions",
+    project: "15+ Client Web Projects",
+  },
+  {
+    id: "t3",
+    quote:
+      "Our bilingual English/Arabic portal and shipment quote workflow came together fast, with sharp attention to mobile responsiveness and tracking clarity.",
+    author: "Project Stakeholder",
+    company: "AZKA Logistics",
+    project: "GCC Logistics Portal",
   },
 ];

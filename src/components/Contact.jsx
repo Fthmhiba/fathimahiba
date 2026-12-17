@@ -20,7 +20,7 @@ export default function Contact({ onOpenModal, onNotify }) {
           <span className="outline">something.</span>
         </h2>
         <p className="contact-lede">
-          Based in Dubai, UAE on a visit visa and available immediately. Open to full-stack &amp; MERN roles, engineering contracts, and opportunities across the UAE and GCC region. Email is the fastest way to reach me.
+          Based in Dubai, UAE — available immediately and open to relocation or remote work. Open to full-stack &amp; MERN roles, engineering contracts, and client platforms across the UAE, GCC, and globally.
         </p>
 
         <div className="contact-action-row">

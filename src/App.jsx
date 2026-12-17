@@ -3,6 +3,7 @@ import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import Marquee from './components/Marquee';
 import Work from './components/Work';
+import Testimonials from './components/Testimonials';
 import Experience from './components/Experience';
 import Stack from './components/Stack';
 import Contact from './components/Contact';
@@ -30,7 +31,7 @@ export default function App() {
     const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     if (reduced || !('IntersectionObserver' in window)) return;
 
-    const elements = document.querySelectorAll('.timeline-item, .stack-card');
+    const elements = document.querySelectorAll('.timeline-item, .core-stack-card, .testimonial-card');
     elements.forEach((el) => el.classList.add('reveal'));
 
     const observer = new IntersectionObserver(
@@ -73,6 +74,7 @@ export default function App() {
         <Hero onOpenContact={() => setIsModalOpen(true)} />
         <Marquee />
         <Work />
+        <Testimonials />
         <Experience />
         <Stack />
         <Contact
